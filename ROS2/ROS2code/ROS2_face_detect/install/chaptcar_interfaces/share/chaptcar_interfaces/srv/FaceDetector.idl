@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from chaptcar_interfaces/srv/FaceDetector.srv
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/Image.idl"
+
+module chaptcar_interfaces {
+  module srv {
+    struct FaceDetector_Request {
+      sensor_msgs::msg::Image image;
+
+      sequence<int32> target_ids;
+
+      sequence<sensor_msgs::msg::Image> target_images;
+    };
+    struct FaceDetector_Response {
+      int16 number;
+
+      float use_time;
+
+      boolean is_same_person;
+
+      float face_distance;
+
+      string message;
+
+      sequence<int32> top;
+
+      sequence<int32> right;
+
+      sequence<int32> bottom;
+
+      sequence<int32> left;
+
+      sequence<int32> matched_target_ids;
+
+      sequence<int32> matched_face_indices;
+
+      sequence<float> matched_face_distances;
+    };
+  };
+};

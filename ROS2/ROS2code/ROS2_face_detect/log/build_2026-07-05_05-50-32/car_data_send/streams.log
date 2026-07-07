@@ -1,0 +1,58 @@
+[0.042s] Invoking command in '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send -- -j2 -l2
+[0.084s] -- Found ament_cmake: 1.1.6 (/opt/ros/galactic/share/ament_cmake/cmake)
+[0.128s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.246s] -- Found ament_index_cpp: 1.2.0 (/opt/ros/galactic/share/ament_index_cpp/cmake)
+[0.250s] -- Found rclcpp: 9.2.2 (/opt/ros/galactic/share/rclcpp/cmake)
+[0.308s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.318s] -- Found rosidl_adapter: 2.2.3 (/opt/ros/galactic/share/rosidl_adapter/cmake)
+[0.643s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.732s] -- Found rmw_implementation_cmake: 3.3.1 (/opt/ros/galactic/share/rmw_implementation_cmake/cmake)
+[0.736s] -- Found rmw_cyclonedds_cpp: 0.22.6 (/opt/ros/galactic/share/rmw_cyclonedds_cpp/cmake)
+[0.763s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.957s] -- Found geometry_msgs: 2.2.4 (/opt/ros/galactic/share/geometry_msgs/cmake)
+[0.998s] -- Found nav_msgs: 2.2.4 (/opt/ros/galactic/share/nav_msgs/cmake)
+[1.071s] -- Found sensor_msgs: 2.2.4 (/opt/ros/galactic/share/sensor_msgs/cmake)
+[1.133s] -- Found chaptcar_interfaces: 0.0.0 (/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces/share/chaptcar_interfaces/cmake)
+[1.414s] -- Found ament_lint_auto: 0.10.7 (/opt/ros/galactic/share/ament_lint_auto/cmake)
+[1.527s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.529s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.532s] -- Configured cppcheck include dirs: /home/fibo/ros2_code/ROS2_face_detect/src/car_data_send/include
+[1.532s] -- Configured cppcheck exclude dirs and/or files: 
+[1.535s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.535s] -- Configured cpplint exclude dirs and/or files: 
+[1.541s] -- Added test 'lint_cmake' to check CMake code style
+[1.543s] -- Added test 'uncrustify' to check C / C++ code style
+[1.544s] -- Configured uncrustify additional arguments: 
+[1.545s] -- Added test 'xmllint' to check XML markup files
+[1.552s] -- Configuring done
+[1.592s] -- Generating done
+[1.609s] -- Build files have been written to: /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send
+[1.701s] [35m[1mScanning dependencies of target car_data_send[0m
+[1.863s] [ 50%] [32mBuilding CXX object CMakeFiles/car_data_send.dir/src/car_data_send.cpp.o[0m
+[6.796s] [100%] [32m[1mLinking CXX executable car_data_send[0m
+[7.818s] [100%] Built target car_data_send
+[7.835s] Invoked command in '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send -- -j2 -l2
+[7.836s] Invoking command in '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send
+[7.846s] -- Install configuration: ""
+[7.847s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/lib/car_data_send/car_data_send
+[7.855s] -- Set runtime path of "/home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/lib/car_data_send/car_data_send" to ""
+[7.855s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/source
+[7.856s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/source/001.jpg
+[7.870s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/source/111.png
+[7.899s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/source/002.jpg
+[7.905s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/ament_index/resource_index/package_run_dependencies/car_data_send
+[7.906s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/ament_index/resource_index/parent_prefix_path/car_data_send
+[7.906s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/environment/ament_prefix_path.sh
+[7.907s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/environment/ament_prefix_path.dsv
+[7.908s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/environment/path.sh
+[7.909s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/environment/path.dsv
+[7.909s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/local_setup.bash
+[7.910s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/local_setup.sh
+[7.911s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/local_setup.zsh
+[7.912s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/local_setup.dsv
+[7.913s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/package.dsv
+[7.914s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/ament_index/resource_index/packages/car_data_send
+[7.914s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/cmake/car_data_sendConfig.cmake
+[7.915s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/cmake/car_data_sendConfig-version.cmake
+[7.916s] -- Installing: /home/fibo/ros2_code/ROS2_face_detect/install/car_data_send/share/car_data_send/package.xml
+[7.925s] Invoked command in '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send

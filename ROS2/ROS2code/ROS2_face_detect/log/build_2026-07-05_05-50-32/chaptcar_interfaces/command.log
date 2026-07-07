@@ -1,0 +1,4 @@
+Invoking command in '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces -- -j2 -l2
+Invoked command in '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces -- -j2 -l2
+Invoking command in '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces
+Invoked command in '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces

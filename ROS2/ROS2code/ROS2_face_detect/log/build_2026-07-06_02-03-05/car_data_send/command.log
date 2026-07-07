@@ -1,0 +1,2 @@
+Invoking command in '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send -- -j2 -l2
+Invoked command in '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send' returned '2': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /home/fibo/ros2_code/ROS2_face_detect/build/car_data_send -- -j2 -l2

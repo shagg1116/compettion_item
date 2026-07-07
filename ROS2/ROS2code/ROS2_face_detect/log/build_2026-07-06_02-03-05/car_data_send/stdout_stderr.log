@@ -1,0 +1,9 @@
+[35m[1mScanning dependencies of target car_data_send[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/car_data_send.dir/src/car_data_send.cpp.o[0m
+[01m[K/home/fibo/ros2_code/ROS2_face_detect/src/car_data_send/src/car_data_send.cpp:20:10:[m[K [01;31m[Kfatal error: [m[Khaobot_m702/msg/m702_air_sensor.hpp: 没有那个文件或目录
+   20 | #include [01;31m[K"haobot_m702/msg/m702_air_sensor.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+make[2]: *** [CMakeFiles/car_data_send.dir/build.make:63：CMakeFiles/car_data_send.dir/src/car_data_send.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:78：CMakeFiles/car_data_send.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

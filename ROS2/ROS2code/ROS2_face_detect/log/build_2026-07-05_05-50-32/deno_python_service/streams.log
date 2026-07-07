@@ -1,0 +1,29 @@
+[1.123s] Invoking command in '/home/fibo/ros2_code/ROS2_face_detect/src/deno_python_service': AMENT_PREFIX_PATH=/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces LD_LIBRARY_PATH=/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages:/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/deno_python_service build --build-base /home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/build install --record /home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/install.log --single-version-externally-managed install_data
+[1.552s] running egg_info
+[1.561s] writing manifest file '../../build/deno_python_service/deno_python_service.egg-info/SOURCES.txt'
+[1.561s] running build
+[1.561s] running build_py
+[1.562s] running install
+[1.562s] running install_lib
+[1.563s] creating /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages/deno_python_service
+[1.567s] byte-compiling /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages/deno_python_service/face_detect_node.py to face_detect_node.cpython-38.pyc
+[1.568s] byte-compiling /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages/deno_python_service/learn_face_detect.py to learn_face_detect.cpython-38.pyc
+[1.568s] byte-compiling /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages/deno_python_service/__init__.py to __init__.cpython-38.pyc
+[1.569s] byte-compiling /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages/deno_python_service/face_detect_client_node.py to face_detect_client_node.cpython-38.pyc
+[1.569s] running install_data
+[1.570s] creating /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/ament_index
+[1.570s] creating /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/ament_index/resource_index
+[1.570s] creating /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/ament_index/resource_index/packages
+[1.570s] copying resource/deno_python_service -> /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/ament_index/resource_index/packages
+[1.571s] copying package.xml -> /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service
+[1.571s] creating /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service/resource
+[1.571s] copying resource/001.jpg -> /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service/resource
+[1.575s] copying resource/002.jpg -> /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service/resource
+[1.579s] creating /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service/launch
+[1.579s] copying launch/actions.launch.py -> /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service/launch
+[1.580s] copying launch/demo.launch.py -> /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/share/deno_python_service/launch
+[1.580s] running install_egg_info
+[1.582s] Copying ../../build/deno_python_service/deno_python_service.egg-info to /home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages/deno_python_service-0.0.0-py3.8.egg-info
+[1.582s] running install_scripts
+[1.598s] writing list of installed files to '/home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/install.log'
+[1.628s] Invoked command in '/home/fibo/ros2_code/ROS2_face_detect/src/deno_python_service' returned '0': AMENT_PREFIX_PATH=/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces LD_LIBRARY_PATH=/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fibo/ros2_code/ROS2_face_detect/install/deno_python_service/lib/python3.8/site-packages:/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/deno_python_service build --build-base /home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/build install --record /home/fibo/ros2_code/ROS2_face_detect/build/deno_python_service/install.log --single-version-externally-managed install_data

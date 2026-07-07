@@ -1,0 +1,217 @@
+[0.000000] (-) TimerEvent: {}
+[0.000916] (car_data_send) JobQueued: {'identifier': 'car_data_send', 'dependencies': OrderedDict()}
+[0.001019] (chaptcar_interfaces) JobQueued: {'identifier': 'chaptcar_interfaces', 'dependencies': OrderedDict()}
+[0.001382] (deno_python_service) JobQueued: {'identifier': 'deno_python_service', 'dependencies': OrderedDict([('chaptcar_interfaces', '/home/fibo/ros2_code/ROS2_face_detect/install/chaptcar_interfaces')])}
+[0.001410] (chaptcar_interfaces) JobStarted: {'identifier': 'chaptcar_interfaces'}
+[0.060913] (car_data_send) JobStarted: {'identifier': 'car_data_send'}
+[0.073858] (chaptcar_interfaces) JobProgress: {'identifier': 'chaptcar_interfaces', 'progress': 'cmake'}
+[0.079673] (chaptcar_interfaces) JobProgress: {'identifier': 'chaptcar_interfaces', 'progress': 'build'}
+[0.079744] (chaptcar_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'fibo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '1873'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/x86_64-linux-gnu:/opt/ros/galactic/lib'), ('HOME', '/home/fibo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1780'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2314'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'galactic'), ('LOGNAME', 'fibo'), ('JOURNAL_STREAM', '8:55993'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fibo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/fibo/.local/bin:/opt/ros/galactic/bin:/home/fibo/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/fibo/.fishros/bin/:/home/fibo/.fishros/bin/'), ('SESSION_MANAGER', 'local/123:@/tmp/.ICE-unix/1908,unix/123:/tmp/.ICE-unix/1908'), ('INVOCATION_ID', '49f045c4e1264de69a932ea75ad878ce'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-eea44ed3d7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/galactic'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/galactic/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/galactic')]), 'shell': False}
+[0.100754] (car_data_send) JobProgress: {'identifier': 'car_data_send', 'progress': 'cmake'}
+[0.100929] (-) TimerEvent: {}
+[0.109015] (car_data_send) JobProgress: {'identifier': 'car_data_send', 'progress': 'build'}
+[0.109509] (car_data_send) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send', '--', '-j2', '-l2'], 'cwd': '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'fibo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '1873'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/x86_64-linux-gnu:/opt/ros/galactic/lib'), ('HOME', '/home/fibo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1780'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2314'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'galactic'), ('LOGNAME', 'fibo'), ('JOURNAL_STREAM', '8:55993'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fibo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/fibo/.local/bin:/opt/ros/galactic/bin:/home/fibo/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/fibo/.fishros/bin/:/home/fibo/.fishros/bin/'), ('SESSION_MANAGER', 'local/123:@/tmp/.ICE-unix/1908,unix/123:/tmp/.ICE-unix/1908'), ('INVOCATION_ID', '49f045c4e1264de69a932ea75ad878ce'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-eea44ed3d7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/galactic'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fibo/ros2_code/ROS2_face_detect/build/car_data_send'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/galactic/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/galactic')]), 'shell': False}
+[0.201118] (-) TimerEvent: {}
+[0.255571] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.1.6 (/opt/ros/galactic/share/ament_cmake/cmake)\n'}
+[0.301783] (-) TimerEvent: {}
+[0.329691] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[0.329938] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.368234] (car_data_send) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target car_data_send\x1b[0m\n'}
+[0.401915] (-) TimerEvent: {}
+[0.427566] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found sensor_msgs: 2.2.4 (/opt/ros/galactic/share/sensor_msgs/cmake)\n'}
+[0.502058] (-) TimerEvent: {}
+[0.568475] (car_data_send) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/car_data_send.dir/src/car_data_send.cpp.o\x1b[0m\n'}
+[0.587799] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.600405] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 2.2.3 (/opt/ros/galactic/share/rosidl_adapter/cmake)\n'}
+[0.602249] (-) TimerEvent: {}
+[0.703297] (-) TimerEvent: {}
+[0.743785] (car_data_send) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fibo/ros2_code/ROS2_face_detect/src/car_data_send/src/car_data_send.cpp:20:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kfatal error: \x1b[m\x1b[Khaobot_m702/msg/m702_air_sensor.hpp: \xe6\xb2\xa1\xe6\x9c\x89\xe9\x82\xa3\xe4\xb8\xaa\xe6\x96\x87\xe4\xbb\xb6\xe6\x88\x96\xe7\x9b\xae\xe5\xbd\x95\n'}
+[0.744508] (car_data_send) StderrLine: {'line': b'   20 | #include \x1b[01;31m\x1b[K"haobot_m702/msg/m702_air_sensor.hpp"\x1b[m\x1b[K\n'}
+[0.744958] (car_data_send) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.745345] (car_data_send) StderrLine: {'line': b'compilation terminated.\n'}
+[0.749723] (car_data_send) StderrLine: {'line': b'make[2]: *** [CMakeFiles/car_data_send.dir/build.make:63\xef\xbc\x9aCMakeFiles/car_data_send.dir/src/car_data_send.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[0.750754] (car_data_send) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:78\xef\xbc\x9aCMakeFiles/car_data_send.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[0.751199] (car_data_send) StderrLine: {'line': b'make: *** [Makefile:141\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[0.753893] (car_data_send) CommandEnded: {'returncode': 2}
+[0.786423] (car_data_send) JobEnded: {'identifier': 'car_data_send', 'rc': 2}
+[0.803928] (-) TimerEvent: {}
+[0.895483] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.904411] (-) TimerEvent: {}
+[1.005247] (-) TimerEvent: {}
+[1.106662] (-) TimerEvent: {}
+[1.166353] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.1.1 (/opt/ros/galactic/share/rosidl_default_generators/cmake)\n'}
+[1.198756] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[1.207148] (-) TimerEvent: {}
+[1.308182] (-) TimerEvent: {}
+[1.408068] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/galactic/share/ament_cmake_ros/cmake)\n'}
+[1.408285] (-) TimerEvent: {}
+[1.509072] (-) TimerEvent: {}
+[1.610703] (-) TimerEvent: {}
+[1.711289] (-) TimerEvent: {}
+[1.785071] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.812501] (-) TimerEvent: {}
+[1.913251] (-) TimerEvent: {}
+[1.924044] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.959335] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[1.960598] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/galactic/share/python_cmake_module/cmake)\n'}
+[1.987344] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.987627] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[1.987715] (chaptcar_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so\n'}
+[2.014284] (-) TimerEvent: {}
+[2.049967] (chaptcar_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.10.7 (/opt/ros/galactic/share/ament_lint_auto/cmake)\n'}
+[2.087801] (chaptcar_interfaces) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.090685] (chaptcar_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.092623] (chaptcar_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.100357] (chaptcar_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.114396] (-) TimerEvent: {}
+[2.215061] (-) TimerEvent: {}
+[2.224468] (chaptcar_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[2.257419] (chaptcar_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/fibo/ros2_code/ROS2_face_detect/build/chaptcar_interfaces\n'}
+[2.302498] (chaptcar_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.304364] (chaptcar_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.315648] (-) TimerEvent: {}
+[2.416651] (-) TimerEvent: {}
+[2.517819] (-) TimerEvent: {}
+[2.618562] (-) TimerEvent: {}
+[2.719915] (-) TimerEvent: {}
+[2.820928] (-) TimerEvent: {}
+[2.923355] (-) TimerEvent: {}
+[2.976662] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_generator_c\x1b[0m\n'}
+[2.995592] (chaptcar_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/chaptcar_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chaptcar_interfaces/srv/detail/face_detector__functions.c.o\x1b[0m\n'}
+[3.009368] (chaptcar_interfaces) StdoutLine: {'line': b'[  9%] Built target chaptcar_interfaces__cpp\n'}
+[3.023891] (-) TimerEvent: {}
+[3.055596] (chaptcar_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.124328] (-) TimerEvent: {}
+[3.226305] (-) TimerEvent: {}
+[3.254165] (chaptcar_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libchaptcar_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[3.326590] (-) TimerEvent: {}
+[3.427531] (-) TimerEvent: {}
+[3.498367] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[3.528409] (-) TimerEvent: {}
+[3.531501] (chaptcar_interfaces) StdoutLine: {'line': b'[ 16%] Built target chaptcar_interfaces__rosidl_generator_c\n'}
+[3.548661] (chaptcar_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.571355] (chaptcar_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chaptcar_interfaces/srv/detail/dds_fastrtps/face_detector__type_support.cpp.o\x1b[0m\n'}
+[3.629447] (-) TimerEvent: {}
+[3.730339] (-) TimerEvent: {}
+[3.831195] (-) TimerEvent: {}
+[3.933068] (-) TimerEvent: {}
+[4.035909] (-) TimerEvent: {}
+[4.125236] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[4.136169] (-) TimerEvent: {}
+[4.201236] (chaptcar_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chaptcar_interfaces/srv/detail/face_detector__type_support.cpp.o\x1b[0m\n'}
+[4.236564] (-) TimerEvent: {}
+[4.337614] (-) TimerEvent: {}
+[4.438494] (-) TimerEvent: {}
+[4.541003] (-) TimerEvent: {}
+[4.643451] (-) TimerEvent: {}
+[4.744268] (-) TimerEvent: {}
+[4.845311] (-) TimerEvent: {}
+[4.946249] (-) TimerEvent: {}
+[5.000735] (chaptcar_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking CXX shared library libchaptcar_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.046361] (-) TimerEvent: {}
+[5.148406] (-) TimerEvent: {}
+[5.249201] (-) TimerEvent: {}
+[5.285916] (chaptcar_interfaces) StdoutLine: {'line': b'[ 29%] Built target chaptcar_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[5.297981] (chaptcar_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32m\x1b[1mLinking CXX shared library libchaptcar_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.317385] (chaptcar_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.349464] (-) TimerEvent: {}
+[5.450567] (-) TimerEvent: {}
+[5.552077] (-) TimerEvent: {}
+[5.622000] (chaptcar_interfaces) StdoutLine: {'line': b'[ 35%] Built target chaptcar_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[5.653306] (-) TimerEvent: {}
+[5.674743] (chaptcar_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.753438] (-) TimerEvent: {}
+[5.786930] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[5.855286] (-) TimerEvent: {}
+[5.887065] (chaptcar_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chaptcar_interfaces/srv/face_detector__type_support.cpp.o\x1b[0m\n'}
+[5.955450] (-) TimerEvent: {}
+[6.056560] (-) TimerEvent: {}
+[6.157677] (-) TimerEvent: {}
+[6.258677] (-) TimerEvent: {}
+[6.286095] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[6.319573] (chaptcar_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chaptcar_interfaces/srv/detail/face_detector__type_support_c.cpp.o\x1b[0m\n'}
+[6.359323] (-) TimerEvent: {}
+[6.460153] (-) TimerEvent: {}
+[6.561751] (-) TimerEvent: {}
+[6.663032] (-) TimerEvent: {}
+[6.684623] (chaptcar_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library libchaptcar_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.757053] (chaptcar_interfaces) StdoutLine: {'line': b'[ 48%] Built target chaptcar_interfaces__rosidl_typesupport_cpp\n'}
+[6.764615] (-) TimerEvent: {}
+[6.772488] (chaptcar_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.864783] (-) TimerEvent: {}
+[6.965787] (-) TimerEvent: {}
+[7.067418] (-) TimerEvent: {}
+[7.168243] (-) TimerEvent: {}
+[7.269167] (-) TimerEvent: {}
+[7.369944] (-) TimerEvent: {}
+[7.447864] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[7.470074] (-) TimerEvent: {}
+[7.539925] (chaptcar_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libchaptcar_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.544325] (chaptcar_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chaptcar_interfaces/srv/face_detector__type_support.cpp.o\x1b[0m\n'}
+[7.570239] (-) TimerEvent: {}
+[7.625540] (chaptcar_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libchaptcar_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.672177] (-) TimerEvent: {}
+[7.674436] (chaptcar_interfaces) StdoutLine: {'line': b'[ 61%] Built target chaptcar_interfaces__rosidl_typesupport_c\n'}
+[7.734467] (chaptcar_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.772849] (-) TimerEvent: {}
+[7.839878] (chaptcar_interfaces) StdoutLine: {'line': b'[ 64%] Built target chaptcar_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[7.874582] (-) TimerEvent: {}
+[7.976571] (-) TimerEvent: {}
+[8.077316] (-) TimerEvent: {}
+[8.153715] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[8.177622] (-) TimerEvent: {}
+[8.182805] (chaptcar_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chaptcar_interfaces/srv/detail/face_detector__type_support.c.o\x1b[0m\n'}
+[8.260248] (chaptcar_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking C shared library libchaptcar_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.277834] (-) TimerEvent: {}
+[8.309482] (chaptcar_interfaces) StdoutLine: {'line': b'[ 70%] Built target chaptcar_interfaces__rosidl_typesupport_introspection_c\n'}
+[8.378125] (-) TimerEvent: {}
+[8.425063] (chaptcar_interfaces) StdoutLine: {'line': b'[ 70%] Built target chaptcar_interfaces\n'}
+[8.478709] (-) TimerEvent: {}
+[8.523597] (chaptcar_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[8.578919] (-) TimerEvent: {}
+[8.681405] (-) TimerEvent: {}
+[8.783713] (-) TimerEvent: {}
+[8.884800] (-) TimerEvent: {}
+[8.985536] (-) TimerEvent: {}
+[9.087850] (-) TimerEvent: {}
+[9.189268] (-) TimerEvent: {}
+[9.290201] (-) TimerEvent: {}
+[9.391701] (-) TimerEvent: {}
+[9.493808] (-) TimerEvent: {}
+[9.589542] (chaptcar_interfaces) StdoutLine: {'line': b'[ 74%] Built target chaptcar_interfaces__py\n'}
+[9.593976] (-) TimerEvent: {}
+[9.606243] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__python\x1b[0m\n'}
+[9.669983] (chaptcar_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/chaptcar_interfaces__python.dir/rosidl_generator_py/chaptcar_interfaces/srv/_face_detector_s.c.o\x1b[0m\n'}
+[9.694117] (-) TimerEvent: {}
+[9.796203] (-) TimerEvent: {}
+[9.897431] (-) TimerEvent: {}
+[9.998518] (-) TimerEvent: {}
+[10.044613] (chaptcar_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/chaptcar_interfaces/libchaptcar_interfaces__python.so\x1b[0m\n'}
+[10.098682] (-) TimerEvent: {}
+[10.201383] (-) TimerEvent: {}
+[10.236195] (chaptcar_interfaces) StdoutLine: {'line': b'[ 80%] Built target chaptcar_interfaces__python\n'}
+[10.283953] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[10.289801] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[10.301608] (-) TimerEvent: {}
+[10.352501] (chaptcar_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/chaptcar_interfaces/_chaptcar_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[10.374485] (chaptcar_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/chaptcar_interfaces/_chaptcar_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[10.401840] (-) TimerEvent: {}
+[10.505478] (-) TimerEvent: {}
+[10.606474] (-) TimerEvent: {}
+[10.652341] (chaptcar_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/chaptcar_interfaces/chaptcar_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[10.662040] (chaptcar_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/chaptcar_interfaces/chaptcar_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[10.707659] (-) TimerEvent: {}
+[10.806750] (chaptcar_interfaces) StdoutLine: {'line': b'[ 93%] Built target chaptcar_interfaces__rosidl_typesupport_c__pyext\n'}
+[10.808371] (-) TimerEvent: {}
+[10.868961] (chaptcar_interfaces) StdoutLine: {'line': b'[ 93%] Built target chaptcar_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[10.879960] (chaptcar_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target chaptcar_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[10.908524] (-) TimerEvent: {}
+[10.979153] (chaptcar_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/chaptcar_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/chaptcar_interfaces/_chaptcar_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[11.010215] (-) TimerEvent: {}
+[11.112693] (-) TimerEvent: {}
+[11.148857] (chaptcar_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/chaptcar_interfaces/chaptcar_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[11.211727] (chaptcar_interfaces) StdoutLine: {'line': b'[100%] Built target chaptcar_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[11.213097] (-) TimerEvent: {}
+[11.237570] (chaptcar_interfaces) JobEnded: {'identifier': 'chaptcar_interfaces', 'rc': 'SIGINT'}
+[11.248432] (deno_python_service) JobSkipped: {'identifier': 'deno_python_service'}
+[11.248492] (-) EventReactorShutdown: {}
